@@ -51,6 +51,8 @@ describe('pages statiques de l\'Atlas', () => {
     let checked = 0;
     for (const html of pages.values()) {
       for (const [, href] of html.matchAll(/href="(\/atlas\/[^"#]*)(?:#[^"]*)?"/g)) {
+        // Connect is built separately by vite.connect.config.ts; its routes are tested there.
+        if (new URL(href.replaceAll('&amp;', '&'), 'https://example.test').pathname === '/atlas/connect/') continue;
         // Le rapport d'audit est ajouté par prerender.mjs après buildAll(ctx).
         // L'espace du Sénat est construit à part : son lien sort de cet ensemble de pages.
         if (/\.(css|svg|jpg)$/.test(href) || href === '/atlas/' || href === '/atlas/senat/' || href === '/atlas/europe/' || href === '/atlas/ensemble/' || href === urls.audit(ctx)) continue;

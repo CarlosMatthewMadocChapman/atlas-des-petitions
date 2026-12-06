@@ -51,3 +51,5 @@ for (const id of ids) {
   run('npx', ['vite', 'build', '--outDir', space.out], env);
   run('node', ['scripts/prerender.mjs', space.out], env);
 }
+// Connect reads the same three published data directories, never a second catalogue.
+run('npx', ['vite', 'build', '--config', 'vite.connect.config.ts', '--outDir', site], {});

@@ -33,6 +33,7 @@ function SiteNav() {
   return (
     <nav className="nav" aria-label="Navigation principale">
       <NavLink to="/recherche">Explorer</NavLink>
+      <a href="/atlas/connect/">Atlas Connect</a>
       <NavLink to="/ecrire">Votre idée</NavLink>
       <NavLink to="/constellations">Constellations</NavLink>
       <NavLink to="/comparer">

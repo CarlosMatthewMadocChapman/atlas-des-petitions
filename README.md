@@ -2,7 +2,9 @@
 
 > Le code et les données de [radiodufutur.com/atlas](https://radiodufutur.com/atlas/), publiés pour que chacun puisse voir comment ça marche, le vérifier et le réutiliser.
 
-Moteur citoyen de découverte et de rapprochement des pétitions de l'Assemblée nationale.
+Moteur citoyen de découverte et de rapprochement des pétitions de l'Assemblée nationale, du Sénat et des initiatives citoyennes européennes.
+
+[Atlas Connect](https://radiodufutur.com/atlas/connect/) permet de composer, partager et intégrer des sélections de ces trois corpus. [Documentation d’intégration](docs/ATLAS-CONNECT.md) · [Démonstration externe](https://carlosmatthewmadocchapman.github.io/atlas-des-petitions/connect-demo/).
 **Expérimentation indépendante, sans affiliation institutionnelle** : on ne peut pas signer ici, chaque fiche renvoie vers la
 pétition officielle.
 

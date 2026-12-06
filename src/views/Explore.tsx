@@ -12,6 +12,8 @@ import { EMPTY_FILTERS, paginate, parseFilters, runQuery, serializeFilters, type
 import { plural } from '../lib/format';
 import { useDocumentTitle } from '../lib/hooks';
 import { useCore, useSearchEngine } from '../state/DataContext';
+import { contextHref } from '../connect/model';
+import { chamber } from '../lib/chamber';
 
 const SORT_LABEL: Record<SortKey, string> = {
   pertinence: 'Pertinence',
@@ -93,6 +95,7 @@ export function Explore() {
                 </button>
               )}
               <ShareButton path={sharePath} title="Recherche dans l'Atlas des pétitions" label="Partager cette recherche" />
+              <a className="btn btn--ghost" href={contextHref(params, chamber.id)}>Partager ou intégrer cette sélection</a>
               <button
                 type="button"
                 className="btn btn--ghost"
