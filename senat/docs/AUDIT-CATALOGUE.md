@@ -1,11 +1,11 @@
 # Audit du catalogue de pétitions
 
-> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-11-23 (ressource « Pétitions au 23-11-2026 »), récupéré le 2026-11-30. Empreinte SHA-256 : `116e4a71ffba0757…`. Version du moteur : `rapprochement-1.1.0`.
+> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-07 (ressource « Pétitions au 07-12-2026 »), récupéré le 2026-12-07. Empreinte SHA-256 : `e28bffc7581ba488…`. Version du moteur : `rapprochement-1.1.0`.
 
 ## Volume et période
 
-- **887** pétitions, publiées entre **2020-01-30** et **2026-11-17**.
-- Identifiants numériques de 132 à 2520 ; 1502 numéros de cette plage n'apparaissent pas dans le fichier (pétitions non publiées, retirées ou jamais ouvertes : le fichier ne permet pas de le dire).
+- **901** pétitions, publiées entre **2020-01-30** et **2026-12-02**.
+- Identifiants numériques de 132 à 2534 ; 1502 numéros de cette plage n'apparaissent pas dans le fichier (pétitions non publiées, retirées ou jamais ouvertes : le fichier ne permet pas de le dire).
 - Identifiants en double : 0. Statuts inconnus : aucun.
 
 ### Écart avec le catalogue public ouvert
@@ -16,8 +16,8 @@
 
 | Statut | Pétitions |
 | --- | --- |
-| expiree | 769 |
-| ouverte | 113 |
+| expiree | 772 |
+| ouverte | 124 |
 | seuil | 5 |
 
 ### Par année de publication
@@ -30,7 +30,7 @@
 | 2023 | 140 | 0 | 0 | 140 |
 | 2024 | 77 | 0 | 0 | 77 |
 | 2025 | 146 | 0 | 1 | 147 |
-| 2026 | 28 | 113 | 0 | 141 |
+| 2026 | 31 | 124 | 0 | 155 |
 
 ## Soutiens (nombre de votes à la date du fichier)
 
@@ -41,47 +41,47 @@ Les signatures ne sont pas un compteur temps réel et ne mesurent ni la qualité
 | min | 0 |
 | p10 | 7 |
 | p25 | 15 |
-| median | 43 |
+| median | 42 |
 | p75 | 137 |
-| p90 | 414 |
+| p90 | 421 |
 | p99 | 17092 |
 | max | 122484 |
 
 | Tranche de soutiens | Pétitions |
 | --- | --- |
-| 0 à 9 | 138 |
-| 10 à 49 | 339 |
-| 50 à 99 | 130 |
-| 100 à 499 | 204 |
-| 500 à 999 | 29 |
-| 1000 à 4999 | 28 |
+| 0 à 9 | 142 |
+| 10 à 49 | 347 |
+| 50 à 99 | 129 |
+| 100 à 499 | 205 |
+| 500 à 999 | 30 |
+| 1000 à 4999 | 29 |
 | 5000 à 9999 | 6 |
 | 10000 et plus | 13 |
 
-La distribution est très asymétrique : médiane 43, maximum 122484. Valeur absente pour 0 pétitions.
+La distribution est très asymétrique : médiane 42, maximum 122484. Valeur absente pour 0 pétitions.
 
 ## Commissions et législatures
 
 | Commission | Pétitions |
 | --- | --- |
-| (non renseignée) | 887 |
+| (non renseignée) | 901 |
 
 | Législature | Pétitions |
 | --- | --- |
-| (non renseignée) | 887 |
+| (non renseignée) | 901 |
 
 ## Champs absents
 
 | Champ | Valeurs absentes |
 | --- | --- |
-| commission | 887 |
-| legislature | 887 |
-| decision | 887 |
+| commission | 901 |
+| legislature | 901 |
+| decision | 901 |
 | deadline | 2 |
 | votes | 0 |
 | published | 0 |
 
-Descriptions : longueur médiane 1295 caractères, maximum 9952 ; 2 sont proches du plafond de la colonne et peuvent être tronquées ; la description issue du jeu de données n'est donc pas toujours le texte intégral.
+Descriptions : longueur médiane 1321 caractères, maximum 9952 ; 2 sont proches du plafond de la colonne et peuvent être tronquées ; la description issue du jeu de données n'est donc pas toujours le texte intégral.
 
 ## Doublons et rapprochements
 
@@ -98,35 +98,35 @@ Descriptions : longueur médiane 1295 caractères, maximum 9952 ; 2 sont proches
 | Vente de médicaments à l'unité | 2 |
 | Rendre le 10 juin férié | 2 |
 
-- Relations calculées : {'proche': 54, 'complementaire': 549, 'comparaison': 1, 'thematique': 60}.
-- Dossiers thématiques automatiques : 63, regroupant 224 pétitions.
+- Relations calculées : {'proche': 54, 'complementaire': 562, 'comparaison': 2, 'thematique': 62}.
+- Dossiers thématiques automatiques : 64, regroupant 230 pétitions.
 
 ## Familles thématiques (catégorisation automatique)
 
 | Famille | Pétitions |
 | --- | --- |
-| Solidarités et social | 169 |
-| Santé | 154 |
-| Économie et fiscalité | 142 |
-| Justice et sécurité | 132 |
-| Droits fondamentaux | 130 |
-| Travail et emploi | 108 |
-| Démocratie et institutions | 102 |
-| Territoires et services publics | 94 |
+| Solidarités et social | 172 |
+| Santé | 157 |
+| Économie et fiscalité | 145 |
+| Justice et sécurité | 136 |
+| Droits fondamentaux | 131 |
+| Travail et emploi | 113 |
+| Démocratie et institutions | 106 |
+| Territoires et services publics | 96 |
 | Environnement et climat | 90 |
-| Éducation et jeunesse | 62 |
+| Éducation et jeunesse | 67 |
 | Énergie | 55 |
+| Numérique et données | 53 |
 | Condition animale | 51 |
-| Numérique et données | 51 |
 | Logement | 48 |
-| Médias et information | 45 |
-| Culture et patrimoine | 41 |
+| Médias et information | 46 |
+| Culture et patrimoine | 42 |
 | Transports et mobilités | 38 |
-| Europe et international | 36 |
-| Agriculture et alimentation | 35 |
+| Europe et international | 37 |
+| Agriculture et alimentation | 36 |
 | Défense et sécurité nationale | 21 |
 
-512 pétitions ont plusieurs thèmes ; 85 n'en ont aucun.
+525 pétitions ont plusieurs thèmes ; 86 n'en ont aucun.
 
 ## Vocabulaire qui marque chaque année
 
@@ -134,11 +134,11 @@ Descriptions : longueur médiane 1295 caractères, maximum 9952 ; 2 sont proches
 | --- | --- |
 | 2020 | mars, outre, faits, niveau, europeenne, tour, seraient, covid |
 | 2021 | inscription, chasse, issus, relative, adoption, volonte, electronique, connu |
-| 2022 | carburant, elections, electorale, presidentielle, vote, sauf, site, animaux |
-| 2023 | gens, delivre, grace, grande, pension, aucune, medicaux, maximum |
-| 2024 | physique, libre, systeme, definition, etranger, lien, reconnaitre, dit |
-| 2025 | financer, soins, garantir, culturels, acces, touche, soutenir, absence |
-| 2026 | controle, mieux, graves, dispositif, numerique, comprendre, accessible, soignants |
+| 2022 | carburant, elections, electorale, vote, presidentielle, site, sauf, animaux |
+| 2023 | gens, delivre, grace, grande, pension, aucune, maximum, defaut |
+| 2024 | expression, physique, libre, systeme, definition, lien, etrangers, reconnaitre |
+| 2025 | financer, soins, culturels, touche, acces, garantir, soutenir, sociale |
+| 2026 | controle, graves, numerique, dispositif, mieux, manque, accessible, proche |
 
 ## Incohérences et ambiguïtés repérées
 

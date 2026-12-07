@@ -1,6 +1,6 @@
 # Audit du catalogue de pétitions
 
-> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-11-30 (ressource « Registre lu le 2026-11-30 (136 initiatives) »), récupéré le 2026-11-30. Empreinte SHA-256 : `3f14c230a09ebb9a…`. Version du moteur : `rapprochement-1.1.0`.
+> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-07 (ressource « Registre lu le 2026-12-07 (136 initiatives) »), récupéré le 2026-12-07. Empreinte SHA-256 : `a7dc58732aad9ffc…`. Version du moteur : `rapprochement-1.1.0`.
 
 ## Volume et période
 
