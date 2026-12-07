@@ -644,18 +644,18 @@ export function renderLocal(ctx) {
   const path = urls.local(ctx);
   const title = 'Pétitions locales : où s’adresser à sa ville';
   const description = 'Les dispositifs de pétition et d’interpellation des grandes villes françaises : seuils, délais, suites, et lien vers chaque plateforme officielle.';
-  const rows = CITIES.map((c) => `<tr><th scope="row">${esc(c.city)}</th><td>${esc(c.device)}</td><td>${esc(c.threshold)}</td><td>${esc(c.outcome)}</td><td><a href="${esc(c.platform)}" target="_blank" rel="noopener noreferrer">Plateforme</a> · <a href="${esc(c.source)}" target="_blank" rel="noopener noreferrer">Règles</a></td></tr>`).join('');
+  const rows = CITIES.map((c) => `<tr><th scope="row">${esc(c.city)}</th><td>${esc(c.device)}${c.status ? `<p>${esc(c.status)}</p>` : ''}${c.checkedOn ? `<p>Vérifié le ${esc(formatDate(c.checkedOn))}.</p>` : ''}</td><td>${esc(c.threshold)}</td><td>${esc(c.outcome)}</td><td><a href="${esc(c.platform)}" target="_blank" rel="noopener noreferrer">Plateforme</a> · <a href="${esc(c.source)}" target="_blank" rel="noopener noreferrer">Règles</a></td></tr>`).join('');
   const body = `<div class="container page method">
     ${crumbs(ctx, [{ label: 'Pétitions locales' }])}
     <header class="page-head">
-      <p class="eyebrow">Répertoire · vérifié le ${esc(formatDate(LOCAL_CHECKED_ON))}</p>
+      <p class="eyebrow">Répertoire · pétitions locales</p>
       <h1>Pétitions locales : où s’adresser à sa ville</h1>
       <p class="lede">Plusieurs villes ouvrent un droit de pétition ou d’interpellation à leurs habitants, chacune avec ses règles et sa plateforme. Ce répertoire dit où s’adresser ; l’Atlas ne lit ni ne reprend le contenu de ces plateformes.</p>
     </header>
     <div class="prose audit">
       <section>
         <h2>Les règles, ville par ville</h2>
-        <p>Chaque règle vient d’une page officielle de la ville, lue le ${esc(formatDate(LOCAL_CHECKED_ON))}. Elles changent d’un mandat à l’autre : vérifiez-les avant de déposer.</p>
+        <p>Les règles ont été consultées le ${esc(formatDate(LOCAL_CHECKED_ON))}, sauf mise à jour datée dans la ligne concernée. Elles changent d’un mandat à l’autre : vérifiez-les avant de déposer.</p>
         <div style="overflow-x:auto"><table><thead><tr><th scope="col">Ville</th><th scope="col">Dispositif</th><th scope="col">Seuil</th><th scope="col">Suite prévue</th><th scope="col">Liens</th></tr></thead><tbody>${rows}</tbody></table></div>
       </section>
       <section>
