@@ -1,6 +1,6 @@
 # Audit du catalogue de pétitions
 
-> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-07 (ressource « Registre lu le 2026-12-07 (136 initiatives) »), récupéré le 2026-12-07. Empreinte SHA-256 : `a7dc58732aad9ffc…`. Version du moteur : `rapprochement-1.1.0`.
+> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-14 (ressource « Registre lu le 2026-12-14 (136 initiatives) »), récupéré le 2026-12-14. Empreinte SHA-256 : `1e3ce36030dbd936…`. Version du moteur : `rapprochement-1.1.0`.
 
 ## Volume et période
 
@@ -64,10 +64,10 @@ Les signatures ne sont pas un compteur temps réel et ne mesurent ni la qualité
 | 10 à 49 | 0 |
 | 50 à 99 | 0 |
 | 100 à 499 | 2 |
-| 500 à 999 | 1 |
-| 1000 à 4999 | 14 |
-| 5000 à 9999 | 10 |
-| 10000 et plus | 48 |
+| 500 à 999 | 0 |
+| 1000 à 4999 | 15 |
+| 5000 à 9999 | 9 |
+| 10000 et plus | 49 |
 
 La distribution est très asymétrique : médiane 1643, maximum 1721626. Valeur absente pour 0 pétitions.
 

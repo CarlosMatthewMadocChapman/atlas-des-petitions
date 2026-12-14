@@ -1,6 +1,6 @@
 # Audit du catalogue de pétitions
 
-> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-07 (ressource « Pétitions au 07-12-2026 »), récupéré le 2026-12-07. Empreinte SHA-256 : `e28bffc7581ba488…`. Version du moteur : `rapprochement-1.1.0`.
+> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-14 (ressource « Pétitions au 14-12-2026 »), récupéré le 2026-12-14. Empreinte SHA-256 : `5f254d1ff0d985eb…`. Version du moteur : `rapprochement-1.1.0`.
 
 ## Volume et période
 
@@ -16,8 +16,8 @@
 
 | Statut | Pétitions |
 | --- | --- |
-| expiree | 772 |
-| ouverte | 124 |
+| expiree | 786 |
+| ouverte | 110 |
 | seuil | 5 |
 
 ### Par année de publication
@@ -30,7 +30,7 @@
 | 2023 | 140 | 0 | 0 | 140 |
 | 2024 | 77 | 0 | 0 | 77 |
 | 2025 | 146 | 0 | 1 | 147 |
-| 2026 | 31 | 124 | 0 | 155 |
+| 2026 | 45 | 110 | 0 | 155 |
 
 ## Soutiens (nombre de votes à la date du fichier)
 
@@ -49,9 +49,9 @@ Les signatures ne sont pas un compteur temps réel et ne mesurent ni la qualité
 
 | Tranche de soutiens | Pétitions |
 | --- | --- |
-| 0 à 9 | 142 |
-| 10 à 49 | 347 |
-| 50 à 99 | 129 |
+| 0 à 9 | 139 |
+| 10 à 49 | 349 |
+| 50 à 99 | 130 |
 | 100 à 499 | 205 |
 | 500 à 999 | 30 |
 | 1000 à 4999 | 29 |
