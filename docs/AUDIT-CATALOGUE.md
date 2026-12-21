@@ -1,11 +1,11 @@
 # Audit du catalogue de pétitions
 
-> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-14 (ressource « Pétitions au 14-12-2026 »), récupéré le 2026-12-14. Empreinte SHA-256 : `52556e12eb8e8a3d…`. Version du moteur : `rapprochement-1.1.0`.
+> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-21 (ressource « Pétitions au 21-12-2026 »), récupéré le 2026-12-21. Empreinte SHA-256 : `f8478e488a4bfa46…`. Version du moteur : `rapprochement-1.1.0`.
 
 ## Volume et période
 
-- **5620** pétitions, publiées entre **2020-10-01** et **2026-12-09**.
-- Identifiants numériques de 9 à 8464 ; 2836 numéros de cette plage n'apparaissent pas dans le fichier (pétitions non publiées, retirées ou jamais ouvertes : le fichier ne permet pas de le dire).
+- **5713** pétitions, publiées entre **2020-10-01** et **2026-12-17**.
+- Identifiants numériques de 9 à 8585 ; 2864 numéros de cette plage n'apparaissent pas dans le fichier (pétitions non publiées, retirées ou jamais ouvertes : le fichier ne permet pas de le dire).
 - Identifiants en double : 0. Statuts inconnus : aucun.
 
 ### Écart avec le catalogue public ouvert
@@ -20,9 +20,9 @@
 
 | Statut | Pétitions |
 | --- | --- |
-| ouverte | 2740 |
+| ouverte | 2828 |
 | archivee | 1454 |
-| classee | 1405 |
+| classee | 1410 |
 | expiree | 21 |
 
 ### Par année de publication
@@ -34,8 +34,8 @@
 | 2022 | 323 | 0 | 0 | 0 | 323 |
 | 2023 | 597 | 0 | 0 | 0 | 597 |
 | 2024 | 158 | 123 | 19 | 26 | 326 |
-| 2025 | 0 | 1206 | 2 | 552 | 1760 |
-| 2026 | 0 | 76 | 0 | 2162 | 2238 |
+| 2025 | 0 | 1211 | 2 | 547 | 1760 |
+| 2026 | 0 | 76 | 0 | 2255 | 2331 |
 
 ## Soutiens (nombre de votes à la date du fichier)
 
@@ -44,44 +44,44 @@ Les signatures ne sont pas un compteur temps réel et ne mesurent ni la qualité
 | Statistique | Valeur |
 | --- | --- |
 | min | 0 |
-| p10 | 8 |
-| p25 | 21 |
-| median | 61 |
-| p75 | 182 |
-| p90 | 550 |
-| p99 | 13556 |
+| p10 | 7 |
+| p25 | 20 |
+| median | 60 |
+| p75 | 179 |
+| p90 | 548 |
+| p99 | 13334 |
 | max | 2131368 |
 
 | Tranche de soutiens | Pétitions |
 | --- | --- |
-| 0 à 9 | 676 |
-| 10 à 49 | 1843 |
-| 50 à 99 | 954 |
-| 100 à 499 | 1526 |
-| 500 à 999 | 255 |
-| 1000 à 4999 | 244 |
-| 5000 à 9999 | 38 |
+| 0 à 9 | 707 |
+| 10 à 49 | 1882 |
+| 50 à 99 | 958 |
+| 100 à 499 | 1539 |
+| 500 à 999 | 256 |
+| 1000 à 4999 | 247 |
+| 5000 à 9999 | 40 |
 | 10000 et plus | 62 |
 
-La distribution est très asymétrique : médiane 61, maximum 2131368. Valeur absente pour 22 pétitions.
+La distribution est très asymétrique : médiane 60, maximum 2131368. Valeur absente pour 22 pétitions.
 
 ## Commissions et législatures
 
 | Commission | Pétitions |
 | --- | --- |
-| Commission des lois constitutionnelles, de la législation et de l’administration générale de la République | 2065 |
-| Commission des affaires sociales | 1080 |
-| Commission des affaires économiques | 750 |
-| Commission des affaires culturelles et de l'éducation | 545 |
-| Commission des finances, de l’économie générale et du contrôle budgétaire | 505 |
-| Commission du développement durable et de l’aménagement du territoire | 344 |
-| Commission des affaires étrangères | 256 |
+| Commission des lois constitutionnelles, de la législation et de l’administration générale de la République | 2109 |
+| Commission des affaires sociales | 1090 |
+| Commission des affaires économiques | 760 |
+| Commission des affaires culturelles et de l'éducation | 556 |
+| Commission des finances, de l’économie générale et du contrôle budgétaire | 518 |
+| Commission du développement durable et de l’aménagement du territoire | 348 |
+| Commission des affaires étrangères | 257 |
 | Commission de la défense nationale et des forces armées | 47 |
 | (non renseignée) | 28 |
 
 | Législature | Pétitions |
 | --- | --- |
-| (non renseignée) | 4166 |
+| (non renseignée) | 4259 |
 | 2022-2024 | 947 |
 | 2017-2022 | 507 |
 
@@ -90,17 +90,17 @@ La distribution est très asymétrique : médiane 61, maximum 2131368. Valeur ab
 | Champ | Valeurs absentes |
 | --- | --- |
 | commission | 28 |
-| legislature | 4166 |
-| decision | 3851 |
+| legislature | 4259 |
+| decision | 3944 |
 | deadline | 4 |
 | votes | 22 |
 | published | 0 |
 
-Descriptions : longueur médiane 1594 caractères, maximum 9973 ; 6 sont proches du plafond de la colonne et peuvent être tronquées ; la description issue du jeu de données n'est donc pas toujours le texte intégral.
+Descriptions : longueur médiane 1608 caractères, maximum 9973 ; 6 sont proches du plafond de la colonne et peuvent être tronquées ; la description issue du jeu de données n'est donc pas toujours le texte intégral.
 
 ## Doublons et rapprochements
 
-- Titres identiques après normalisation : 126 groupes, 286 pétitions concernées.
+- Titres identiques après normalisation : 127 groupes, 288 pétitions concernées.
 
 | Titre répété | Occurrences |
 | --- | --- |
@@ -113,35 +113,35 @@ Descriptions : longueur médiane 1594 caractères, maximum 9973 ; 6 sont proches
 | Loi duplomb | 4 |
 | petition contre la loi Duplomb | 4 |
 
-- Relations calculées : {'proche': 468, 'complementaire': 7988, 'comparaison': 17, 'thematique': 1271}.
-- Dossiers thématiques automatiques : 451, regroupant 2187 pétitions.
+- Relations calculées : {'proche': 467, 'complementaire': 8113, 'comparaison': 17, 'thematique': 1304}.
+- Dossiers thématiques automatiques : 463, regroupant 2239 pétitions.
 
 ## Familles thématiques (catégorisation automatique)
 
 | Famille | Pétitions |
 | --- | --- |
-| Démocratie et institutions | 1249 |
-| Solidarités et social | 890 |
-| Droits fondamentaux | 888 |
-| Santé | 878 |
-| Économie et fiscalité | 858 |
-| Justice et sécurité | 827 |
-| Travail et emploi | 673 |
-| Territoires et services publics | 619 |
-| Environnement et climat | 452 |
-| Médias et information | 425 |
-| Éducation et jeunesse | 404 |
-| Europe et international | 352 |
-| Numérique et données | 336 |
+| Démocratie et institutions | 1290 |
+| Droits fondamentaux | 913 |
+| Solidarités et social | 904 |
+| Santé | 891 |
+| Économie et fiscalité | 874 |
+| Justice et sécurité | 844 |
+| Travail et emploi | 684 |
+| Territoires et services publics | 625 |
+| Environnement et climat | 456 |
+| Médias et information | 436 |
+| Éducation et jeunesse | 409 |
+| Europe et international | 353 |
+| Numérique et données | 342 |
 | Agriculture et alimentation | 268 |
-| Transports et mobilités | 259 |
-| Culture et patrimoine | 254 |
+| Transports et mobilités | 262 |
+| Culture et patrimoine | 257 |
 | Condition animale | 216 |
-| Énergie | 211 |
-| Logement | 197 |
+| Énergie | 215 |
+| Logement | 198 |
 | Défense et sécurité nationale | 148 |
 
-3387 pétitions ont plusieurs thèmes ; 423 n'en ont aucun.
+3444 pétitions ont plusieurs thèmes ; 428 n'en ont aucun.
 
 ## Vocabulaire qui marque chaque année
 
@@ -149,11 +149,11 @@ Descriptions : longueur médiane 1594 caractères, maximum 9973 ; 6 sont proches
 | --- | --- |
 | 2020 | nocifs, tradition, beau, errants, cerveau, cruaute, attentats, diminuer |
 | 2021 | vaccination, vacciner, covid, virus, pandemie, confinement, sanitaire, alinea |
-| 2022 | bureau, russe, anormal, bureaux, site, election, gaz, livraison |
+| 2022 | bureau, russe, anormal, bureaux, site, election, livraison, gaz |
 | 2023 | brav, contrariete, lallement, entachent, voltigeurs, baillonner, brigade, abat |
-| 2024 | capitale, but, benefique, emmanuel, referendum, vise, significatif, promouvoir |
-| 2025 | etat, duplomb, citoyennes, sante, annees, economie, politique, public |
-| 2026 | public, publique, droit, personnes, cnews, protection, politique, certains |
+| 2024 | capitale, but, benefique, emmanuel, referendum, vise, promouvoir, significatif |
+| 2025 | etat, duplomb, citoyennes, sante, economie, annees, bayrou, gaza |
+| 2026 | public, publique, droit, personnes, protection, politique, cnews, certains |
 
 ## Incohérences et ambiguïtés repérées
 
