@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { buildAdjacency, parseRelations, toPetitions, type RawCatalog, type RawRelations, type RawSearch } from '../lib/data';
 import { createSearch } from '../lib/search';
 import { parseFilters, runQuery } from '../lib/filters';
-import { contextHref, iframeCode, parseSelection, safeOfficialUrl, selectCorpus, selectionUrl, serializeSelection, SOURCES, type Corpus } from './model';
+import { contextHref, iframeCode, partnerOf, parseSelection, safeOfficialUrl, selectCorpus, selectionUrl, serializeSelection, SOURCES, type Corpus } from './model';
 import type { ChamberId } from '../lib/chamber';
 
 const read = (dir: string, name: string) => JSON.parse(readFileSync(resolve(import.meta.dirname, '../../', dir, 'public/data', name), 'utf8'));
@@ -31,6 +31,23 @@ describe('Atlas Connect URL contract', () => {
   it('retains the source and all filters from an Atlas search', () => {
     const p = new URLSearchParams('q=handicap&theme=sante&statut=ouverte&tri=hasard&graine=17&min=100&commission=lois');
     expect(parseSelection(new URLSearchParams(new URL(contextHref(p, 'senat')).search)).filters).toEqual(parseFilters(p));
+  });
+  it('carries the optional Atlas local attribution without loss', () => {
+    const s = parseSelection(new URLSearchParams('sources=an,senat&theme=environnement&ref=Association%20Eau&refurl=https%3A%2F%2Fexample.org%2F'));
+    expect(s.ref).toBe('Association Eau'); expect(s.refUrl).toBe('https://example.org/');
+    expect(parseSelection(serializeSelection(s))).toEqual(s);
+    expect(iframeCode(s)).toContain('ref=Association+Eau');
+    expect(iframeCode(s)).toContain('refurl=https%3A%2F%2Fexample.org%2F');
+    expect(partnerOf(s)).toEqual({ name: 'Association Eau', url: 'https://example.org/' });
+    expect(partnerOf(parseSelection(new URLSearchParams('sources=an')))).toBe(null);
+  });
+  it('sanitizes untrusted attribution parameters', () => {
+    const s = parseSelection(new URLSearchParams({ ref: '<script>alert(1)</script>', refurl: 'javascript:alert(1)' }));
+    expect(s.ref).toBe('scriptalert(1)script'); expect(s.refUrl).toBe(null);
+    expect(partnerOf(parseSelection(new URLSearchParams({ refurl: 'javascript:alert(1)' })))).toBe(null);
+    expect(partnerOf(parseSelection(new URLSearchParams({ refurl: 'http://example.org' })))).toBe(null);
+    expect(parseSelection(new URLSearchParams({ ref: 'a'.repeat(200) })).ref).toHaveLength(80);
+    expect(partnerOf(parseSelection(new URLSearchParams({ refurl: 'https://www.example.org/page' })))).toEqual({ name: 'example.org', url: 'https://www.example.org/page' });
   });
 });
 for (const id of Object.keys(SOURCES) as ChamberId[]) {

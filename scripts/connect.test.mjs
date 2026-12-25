@@ -15,6 +15,15 @@ describe('Connect publication safeguards', () => {
     expect(html).toContain('n’impliquent aucun partenariat');
     expect(html).not.toContain('<script');
   });
+  it('lists only verified integrations with HTTPS URLs in the gallery', async () => {
+    const { INTEGRATIONS } = await import('../src/connect/integrations.ts');
+    expect(INTEGRATIONS.length).toBeGreaterThan(0);
+    for (const integration of INTEGRATIONS) {
+      expect(integration.url).toMatch(/^https:\/\//);
+      expect(integration.description.fr.length).toBeGreaterThan(0);
+      expect(integration.description.en.length).toBeGreaterThan(0);
+    }
+  });
   // The host rules live outside the public mirror. Their absence there is expected.
   let headers;
   try { headers = read('../public/.htaccess'); } catch { /* standalone public repository */ }

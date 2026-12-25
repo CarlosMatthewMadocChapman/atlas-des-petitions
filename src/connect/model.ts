@@ -12,17 +12,39 @@ export const SOURCES = {
   europe: { base: '/atlas/europe/', fr: 'Initiative citoyenne européenne', en: 'European Citizens’ Initiative', licence: 'CC BY 4.0 (Commission)', licenceUrl: 'https://commission.europa.eu/legal-notice_en' },
 } as const;
 export type Language = 'fr' | 'en';
-export interface Selection { sources: ChamberId[]; filters: FilterState; primary: boolean; limit: number; view: 'list' | 'cards'; lang: Language }
+/** Optional partner attribution (« Atlas local »). Untrusted URL parameters are sanitized here;
+ * rendering stays in React, which escapes values, and refUrl is restricted to HTTPS. */
+function cleanRef(value: string | null): string | null {
+  if (!value) return null;
+  const clean = value.replace(/[<>&"'`/\\]/g, '').replace(/\s+/g, ' ').trim().slice(0, 80);
+  return clean || null;
+}
+function cleanRefUrl(value: string | null): string | null {
+  if (!value) return null;
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' ? url.href : null;
+  } catch { return null; }
+}
+export interface Selection { sources: ChamberId[]; filters: FilterState; primary: boolean; limit: number; view: 'list' | 'cards'; lang: Language; ref: string | null; refUrl: string | null }
+export interface Partner { name: string; url: string | null }
+export function partnerOf(s: Selection): Partner | null {
+  if (!s.ref && !s.refUrl) return null;
+  const name = s.ref ?? (s.refUrl ? new URL(s.refUrl).hostname.replace(/^www\./, '') : null);
+  return name ? { name, url: s.refUrl } : null;
+}
 export function parseSelection(params: URLSearchParams): Selection {
   const requested = params.get('sources');
   const sources = [...new Set((requested ?? 'an').split(',').filter((s): s is ChamberId => Object.hasOwn(SOURCES, s)))];
   const n = Number(params.get('limit') ?? 10);
-  return { sources: sources.length ? sources : ['an'], filters: parseFilters(params), primary: params.get('primary') === '1', limit: Number.isFinite(n) ? Math.min(50, Math.max(1, Math.floor(n))) : 10, view: params.get('view') === 'cards' ? 'cards' : 'list', lang: params.get('lang') === 'en' ? 'en' : 'fr' };
+  return { sources: sources.length ? sources : ['an'], filters: parseFilters(params), primary: params.get('primary') === '1', limit: Number.isFinite(n) ? Math.min(50, Math.max(1, Math.floor(n))) : 10, view: params.get('view') === 'cards' ? 'cards' : 'list', lang: params.get('lang') === 'en' ? 'en' : 'fr', ref: cleanRef(params.get('ref')), refUrl: cleanRefUrl(params.get('refurl')) };
 }
 export function serializeSelection(s: Selection): URLSearchParams {
   const p = serializeFilters({ ...s.filters, page: 1 });
   p.set('v', '1'); p.set('sources', s.sources.join(',')); p.set('limit', String(s.limit)); p.set('view', s.view); p.set('lang', s.lang);
   if (s.primary) p.set('primary', '1');
+  if (s.ref) p.set('ref', s.ref);
+  if (s.refUrl) p.set('refurl', s.refUrl);
   return p;
 }
 export function selectionUrl(s: Selection, embed = false, origin = 'https://radiodufutur.com'): string {

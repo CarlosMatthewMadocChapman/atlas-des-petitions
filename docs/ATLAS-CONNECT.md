@@ -28,11 +28,23 @@ Route de configuration : `/atlas/connect/`. Vue seule : `/atlas/connect/embed/`.
 | `view` | `list` ou `cards` |
 | `limit` | 1 à 50 résultats au total |
 | `primary` | `1` : seule la famille principale compte |
+| `ref` | Nom de l’organisation (attribution « Atlas local »), 80 caractères max, assaini |
+| `refurl` | Site HTTPS de l’organisation ; les autres schémas sont ignorés |
 | `q`, `theme`, `statut`, `commission`, `depuis`, `jusqua`, `min`, `max`, `dossier`, `tri`, `graine` | Contrat existant de `src/lib/filters.ts` |
 
 Le lien est une sélection vivante : les mêmes filtres, graine et ordre sont rejoués sur les données courantes. Il ne fige pas une archive. Plusieurs sources alternent pour répartir le nombre maximum de résultats ; chacune conserve son ordre et ses identifiants. Le nombre de correspondances compte des fiches ; aucun total de signatures inter-sources n’est calculé. La page affiche explicitement cette méthode.
 
 Les URL contiennent les filtres. Leur ouverture transmet nécessairement cette URL au serveur ; la saisie et le calcul des recherches restent locaux. Aucun compte, outil de suivi, formulaire ou service tiers n’est ajouté. Les données des signataires et coordonnées des organisateurs sont absentes du catalogue.
+
+## Atlas local, galerie et snippets
+
+Atlas local ajoute l’attribution d’une organisation à la sélection : le composeur propose deux champs (`ref`, `refurl`), reportés dans le lien permanent et le code HTML. La vue intégrée affiche alors « Sélection proposée par … », avec un lien vers le site de l’organisation si `refurl` est fourni. Les pétitions, sources et liens officiels restent ceux de l’Atlas ; aucune affiliation institutionnelle n’est suggérée. Seul HTTPS est accepté pour `refurl`.
+
+La section « Galerie des intégrations » liste uniquement des intégrations vérifiées (`src/connect/integrations.ts`) ; les démonstrations de Radio du Futur n’impliquent aucun partenariat. Les exemples de la section « Organisations » portent un bouton « Copier le code HTML » pour des snippets prêts à coller.
+
+Atlas local adds an organisation’s attribution to a selection: the composer offers two fields (`ref`, `refurl`), carried into the permanent link and the HTML code. The embedded view then shows “Selection proposed by …”, linking to the organisation’s website when `refurl` is provided. Petitions, sources and official links remain those of the Atlas; no institutional affiliation is suggested. Only HTTPS is accepted for `refurl`.
+
+The “Integration gallery” section lists only verified integrations (`src/connect/integrations.ts`); Radio du Futur demonstrations imply no partnership. The examples in the “Organisations” section include a “Copy HTML code” button for ready-to-paste snippets.
 
 ## Sources et évolution
 
