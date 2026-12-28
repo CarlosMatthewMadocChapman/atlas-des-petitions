@@ -1,11 +1,11 @@
 # Audit du catalogue de pétitions
 
-> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-21 (ressource « Registre lu le 2026-12-21 (136 initiatives) »), récupéré le 2026-12-21. Empreinte SHA-256 : `86312da81a945770…`. Version du moteur : `rapprochement-1.1.0`.
+> Rapport généré automatiquement par `pipeline/` — ne pas modifier à la main. Jeu de données du 2026-12-28 (ressource « Registre lu le 2026-12-28 (137 initiatives) »), récupéré le 2026-12-28. Empreinte SHA-256 : `3d9834ccb0e6ceeb…`. Version du moteur : `rapprochement-1.1.0`.
 
 ## Volume et période
 
-- **136** pétitions, publiées entre **2012-05-09** et **2026-10-06**.
-- Identifiants numériques de 1 à 9186 ; 9050 numéros de cette plage n'apparaissent pas dans le fichier (pétitions non publiées, retirées ou jamais ouvertes : le fichier ne permet pas de le dire).
+- **137** pétitions, publiées entre **2012-05-09** et **2026-12-22**.
+- Identifiants numériques de 1 à 9229 ; 9092 numéros de cette plage n'apparaissent pas dans le fichier (pétitions non publiées, retirées ou jamais ouvertes : le fichier ne permet pas de le dire).
 - Identifiants en double : 0. Statuts inconnus : aucun.
 
 ### Écart avec le catalogue public ouvert
@@ -18,7 +18,7 @@
 | --- | --- |
 | expiree | 78 |
 | retiree | 27 |
-| ouverte | 15 |
+| ouverte | 16 |
 | repondue | 14 |
 | verification | 1 |
 | soumise | 1 |
@@ -41,7 +41,7 @@
 | 2023 | 8 | 0 | 0 | 3 | 0 | 0 | 11 |
 | 2024 | 6 | 0 | 3 | 2 | 0 | 0 | 11 |
 | 2025 | 2 | 3 | 0 | 0 | 1 | 0 | 6 |
-| 2026 | 0 | 12 | 0 | 0 | 0 | 0 | 12 |
+| 2026 | 0 | 13 | 0 | 0 | 0 | 0 | 13 |
 
 ## Soutiens (nombre de votes à la date du fichier)
 
@@ -60,7 +60,7 @@ Les signatures ne sont pas un compteur temps réel et ne mesurent ni la qualité
 
 | Tranche de soutiens | Pétitions |
 | --- | --- |
-| 0 à 9 | 61 |
+| 0 à 9 | 62 |
 | 10 à 49 | 0 |
 | 50 à 99 | 0 |
 | 100 à 499 | 2 |
@@ -75,24 +75,24 @@ La distribution est très asymétrique : médiane 1643, maximum 1721626. Valeur 
 
 | Commission | Pétitions |
 | --- | --- |
-| (non renseignée) | 136 |
+| (non renseignée) | 137 |
 
 | Législature | Pétitions |
 | --- | --- |
-| (non renseignée) | 136 |
+| (non renseignée) | 137 |
 
 ## Champs absents
 
 | Champ | Valeurs absentes |
 | --- | --- |
-| commission | 136 |
-| legislature | 136 |
-| decision | 136 |
-| deadline | 123 |
+| commission | 137 |
+| legislature | 137 |
+| decision | 137 |
+| deadline | 124 |
 | votes | 0 |
 | published | 0 |
 
-Descriptions : longueur médiane 949 caractères, maximum 1788 ; 2 sont proches du plafond de la colonne et peuvent être tronquées ; la description issue du jeu de données n'est donc pas toujours le texte intégral.
+Descriptions : longueur médiane 954 caractères, maximum 1788 ; 2 sont proches du plafond de la colonne et peuvent être tronquées ; la description issue du jeu de données n'est donc pas toujours le texte intégral.
 
 ## Doublons et rapprochements
 
@@ -104,7 +104,7 @@ Descriptions : longueur médiane 949 caractères, maximum 1788 ; 2 sont proches 
 | Let me vote | 2 |
 | Initiative Européenne pour le Pluralisme des Médias | 2 |
 
-- Relations calculées : {'proche': 5, 'complementaire': 141, 'thematique': 7}.
+- Relations calculées : {'proche': 5, 'complementaire': 142, 'thematique': 7}.
 - Dossiers thématiques automatiques : 7, regroupant 30 pétitions.
 
 ## Familles thématiques (catégorisation automatique)
@@ -117,11 +117,11 @@ Descriptions : longueur médiane 949 caractères, maximum 1788 ; 2 sont proches 
 | Droits fondamentaux | 15 |
 | Agriculture et alimentation | 13 |
 | Médias et information | 10 |
+| Santé | 10 |
 | Économie et fiscalité | 10 |
 | Culture et patrimoine | 10 |
 | Transports et mobilités | 9 |
 | Territoires et services publics | 9 |
-| Santé | 9 |
 | Numérique et données | 9 |
 | Condition animale | 7 |
 | Travail et emploi | 7 |
@@ -152,7 +152,7 @@ Descriptions : longueur médiane 949 caractères, maximum 1788 ; 2 sont proches 
 | 2023 | membres, etats, union, europeenne, commission |
 | 2024 | union, commission, europeenne |
 | 2025 |  |
-| 2026 | cadre, europeen, objectif, initiative, europeenne, commission |
+| 2026 | cadre, objectif, europeen, mesures, initiative, europeenne, droit, commission |
 
 ## Incohérences et ambiguïtés repérées
 
